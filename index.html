@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="light">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <title>Aashna Shah, PhD</title>
-  <meta name="description" content="Aashna P. Shah (Aashna Shah) is a Berkowitz Postdoctoral Research Fellow at Harvard Medical School working on AI for clinical decision making: personalized reference intervals, fairness in clinical algorithms, and medical AI evaluation. PhD, Harvard University, 2026.">
+  <meta name="description" content="Aashna P. Shah (Aashna Shah) is a Berkowitz Postdoctoral Research Fellow at Harvard Medical School working on AI for clinical decision making: evaluating large language models, learning from health data at scale, and personalized reference intervals. PhD, Harvard University, 2026.">
   <link rel="canonical" href="https://aashna-shah.com/">
   <link rel="icon" href="/assets/img/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png">
@@ -19,7 +19,7 @@
   <meta name="twitter:image" content="https://aashna-shah.com/assets/img/aashna-p-shah-harvard.jpg">
   <meta name="author" content="Aashna P. Shah">
   <meta name="keywords" content="Aashna Shah, Aashna P. Shah, Harvard Medical School, Department of Biomedical Informatics, machine learning, clinical medicine, reference intervals, NORMA, ARC, medical AI">
-  <meta property="og:description" content="Aashna P. Shah is a Berkowitz Postdoctoral Research Fellow at Harvard Medical School working on AI for clinical decision making.">
+  <meta property="og:description" content="Aashna P. Shah is a Berkowitz Postdoctoral Research Fellow at Harvard Medical School working on AI for clinical decision making, evaluating large language models and learning from health data at scale.">
   <meta property="og:url" content="https://aashna-shah.com/">
   <meta property="og:image" content="https://aashna-shah.com/assets/img/aashna-p-shah-harvard.jpg">
   <link rel="stylesheet" href="/assets/css/style.css?v=e3464df7">
@@ -43,7 +43,7 @@
     },
     "email": "mailto:aashna.p.s@gmail.com",
     "jobTitle": "Berkowitz Postdoctoral Research Fellow",
-    "description": "AI for clinical decision making: personalized reference intervals, fairness in clinical algorithms, and evaluation of medical AI.",
+    "description": "AI for clinical decision making: evaluating large language models, learning from health data at scale, personalized reference intervals, and fairness in clinical algorithms.",
     "worksFor": { "@type": "Organization", "name": "Harvard Medical School, Department of Biomedical Informatics", "url": "https://dbmi.hms.harvard.edu/" },
     "affiliation": { "@type": "Organization", "name": "Harvard Medical School", "url": "https://hms.harvard.edu/" },
     "alumniOf": [
@@ -143,7 +143,7 @@
           </div>
           <div class="hero__bio">
             <p>I am a Berkowitz Postdoctoral Research Fellow in the <a href="https://dbmi.hms.harvard.edu/" target="_blank" rel="noopener">Department of Biomedical Informatics</a> at Harvard Medical School, working with <a href="https://dbmi.hms.harvard.edu/people/arjun-raj-manrai" target="_blank" rel="noopener">Arjun (Raj) Manrai</a>.</p>
-            <p>I work on AI for clinical decision making, asking what "normal" means for each patient. Using longitudinal electronic health records, I build methods that personalize population-based reference ranges and risk scores, so that disease can be caught earlier, diagnosed more accurately, and care can shift toward prevention.</p>
+            <p>I work on AI for clinical decision making, with a focus on evaluating large language models and learning from health data at scale. I build ways to measure medical AI against physician judgment, and methods that use longitudinal electronic health records to learn what "normal" looks like for each patient, so disease can be caught earlier and care can shift toward prevention.</p>
           </div>
         </div>
       </div>
@@ -192,6 +192,21 @@
         </div>
         <div class="theme-list">
           <div class="theme-row">
+            <img class="theme__icon" src="/assets/img/figures/icon-agents.svg" alt="" aria-hidden="true">
+            <div class="theme__body">
+            <h3 class="theme__title">Evaluation of LLMs for Diagnostic Clinical Reasoning</h3>
+            <p class="theme__desc">Developing ways to evaluate large language models and AI agents against physician judgment at scale, and building agents that reason through diagnostic workups and recommend next steps in care. I am especially interested in laboratory test recommendation and benchmarking on real-world health records.</p>
+            <a class="theme__related" href="#pub-judgment"><span class="nw">Related publications<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+          </div>
+          </div>
+          <div class="theme-row">
+            <img class="theme__icon" src="/assets/img/figures/icon-survival.svg" alt="" aria-hidden="true">
+            <div class="theme__body">
+            <h3 class="theme__title">Aligning LLMs for Patient-Level Prognosis</h3>
+            <p class="theme__desc">Large language models describe a patient&rsquo;s risk factors fluently, yet they still trail simple baselines like random survival forests at predicting who will survive, and they tend to overestimate risk. I am building an open benchmark for LLM prognosis across public cohorts (NHANES, MIMIC-IV, MSK-CHORD, SUPPORT2) and de-identified Clalit records, and post-training open-weight models to predict survival curves that are accurate, well calibrated, and hold up on new patients and datasets, while keeping their reasoning readable enough to compare with clinicians&rsquo;.</p>
+          </div>
+          </div>
+          <div class="theme-row">
             <img class="theme__icon" src="/assets/img/figures/icon-baselines.svg" alt="" aria-hidden="true">
             <div class="theme__body">
             <h3 class="theme__title">Learning Representations of Patient Baselines</h3>
@@ -205,14 +220,6 @@
             <h3 class="theme__title">Fairness and Robustness in Clinical Algorithms</h3>
             <p class="theme__desc">Examining how demographic adjustments and model shortcuts shape clinical predictions, and replacing group-level proxies with the individual measurements that actually drive risk. I am especially interested in race-based clinical equations and the robustness of vision-language models across patient populations.</p>
             <a class="theme__related" href="#pub-arc"><span class="nw">Related publications<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
-          </div>
-          </div>
-          <div class="theme-row">
-            <img class="theme__icon" src="/assets/img/figures/icon-agents.svg" alt="" aria-hidden="true">
-            <div class="theme__body">
-            <h3 class="theme__title">Agentic Systems for Clinical Reasoning and Evaluation</h3>
-            <p class="theme__desc">Building AI agents that reason through diagnostic workups and recommend next steps in care, and developing ways to evaluate them against physician judgment at scale. I am especially interested in laboratory test recommendation and benchmarking on real-world health records.</p>
-            <a class="theme__related" href="#pub-judgment"><span class="nw">Related publications<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
           </div>
           </div>
         </div>
