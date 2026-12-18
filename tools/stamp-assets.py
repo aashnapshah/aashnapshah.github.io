@@ -12,8 +12,8 @@ import pathlib
 import re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-PAGES = ("index.html", "gallery/index.html", "404.html")
-ASSETS = ("/assets/css/style.css", "/assets/js/gallery.js")
+PAGES = ("index.html", "404.html")
+ASSETS = ("/assets/css/style.css",)
 
 versions = {}
 for path in ASSETS:
